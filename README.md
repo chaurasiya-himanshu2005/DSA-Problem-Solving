@@ -337,3 +337,4 @@
 | 335 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 28 Nov 2026 | 10:32 am |
 | 336 | [Plus One](./LeetCode/Easy/Plus%20One) | [LeetCode](https://leetcode.com/problems/plus-one/) | Easy | 28 Nov 2026 | 10:33 am |
 | 337 | [Excel Sheet Column Title](./LeetCode/Easy/Excel%20Sheet%20Column%20Title) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | 30 Nov 2026 | 09:50 am |
+| 338 | [Swap Kth Nodes from Ends](./GeeksForGeeks/Medium/Swap%20Kth%20Nodes%20from%20Ends) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/swap-kth-node-from-beginning-and-kth-node-from-end-in-a-singly-linked-list/1) | Medium | 30 Nov 2026 | 09:52 am |
