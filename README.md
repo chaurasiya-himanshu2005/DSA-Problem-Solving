@@ -340,3 +340,4 @@
 | 338 | [Swap Kth Nodes from Ends](./GeeksForGeeks/Medium/Swap%20Kth%20Nodes%20from%20Ends) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/swap-kth-node-from-beginning-and-kth-node-from-end-in-a-singly-linked-list/1) | Medium | 30 Nov 2026 | 09:52 am |
 | 339 | [Contains Duplicate](./LeetCode/Easy/Contains%20Duplicate) | [LeetCode](https://leetcode.com/problems/contains-duplicate/) | Easy | 01 Dec 2026 | 10:41 pm |
 | 340 | [Kth from End of Linked List](./GeeksForGeeks/Easy/Kth%20from%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | 02 Dec 2026 | 09:54 am |
+| 341 | [Total Distance Traveled](./LeetCode/Easy/Total%20Distance%20Traveled) | [LeetCode](https://leetcode.com/problems/total-distance-traveled/) | Easy | 02 Dec 2026 | 10:00 am |
