@@ -341,3 +341,4 @@
 | 339 | [Contains Duplicate](./LeetCode/Easy/Contains%20Duplicate) | [LeetCode](https://leetcode.com/problems/contains-duplicate/) | Easy | 01 Dec 2026 | 10:41 pm |
 | 340 | [Kth from End of Linked List](./GeeksForGeeks/Easy/Kth%20from%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | 02 Dec 2026 | 09:54 am |
 | 341 | [Total Distance Traveled](./LeetCode/Easy/Total%20Distance%20Traveled) | [LeetCode](https://leetcode.com/problems/total-distance-traveled/) | Easy | 02 Dec 2026 | 10:00 am |
+| 342 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 03 Dec 2026 | 02:28 pm |
