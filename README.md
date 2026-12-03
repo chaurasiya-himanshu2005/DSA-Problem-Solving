@@ -342,3 +342,4 @@
 | 340 | [Kth from End of Linked List](./GeeksForGeeks/Easy/Kth%20from%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | 02 Dec 2026 | 09:54 am |
 | 341 | [Total Distance Traveled](./LeetCode/Easy/Total%20Distance%20Traveled) | [LeetCode](https://leetcode.com/problems/total-distance-traveled/) | Easy | 02 Dec 2026 | 10:00 am |
 | 342 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 03 Dec 2026 | 02:28 pm |
+| 343 | [XOR Operation in an Array](./LeetCode/Easy/XOR%20Operation%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | 03 Dec 2026 | 06:39 pm |
