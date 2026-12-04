@@ -344,3 +344,4 @@
 | 342 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 03 Dec 2026 | 02:28 pm |
 | 343 | [XOR Operation in an Array](./LeetCode/Easy/XOR%20Operation%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | 03 Dec 2026 | 06:39 pm |
 | 344 | [Minimum Common Value](./LeetCode/Easy/Minimum%20Common%20Value) | [LeetCode](https://leetcode.com/problems/minimum-common-value/) | Easy | 04 Dec 2026 | 04:03 pm |
+| 345 | [Ways to Reach the n'th Stair](./GeeksForGeeks/Medium/Ways%20to%20Reach%20the%20n'th%20Stair) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1) | Medium | 04 Dec 2026 | 04:05 pm |
