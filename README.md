@@ -343,3 +343,4 @@
 | 341 | [Total Distance Traveled](./LeetCode/Easy/Total%20Distance%20Traveled) | [LeetCode](https://leetcode.com/problems/total-distance-traveled/) | Easy | 02 Dec 2026 | 10:00 am |
 | 342 | [Topological Sort](./GeeksForGeeks/Medium/Topological%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/topological-sort/1) | Medium | 03 Dec 2026 | 02:28 pm |
 | 343 | [XOR Operation in an Array](./LeetCode/Easy/XOR%20Operation%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | 03 Dec 2026 | 06:39 pm |
+| 344 | [Minimum Common Value](./LeetCode/Easy/Minimum%20Common%20Value) | [LeetCode](https://leetcode.com/problems/minimum-common-value/) | Easy | 04 Dec 2026 | 04:03 pm |
