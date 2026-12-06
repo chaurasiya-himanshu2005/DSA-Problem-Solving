@@ -348,3 +348,4 @@
 | 346 | [Find the Difference](./LeetCode/Easy/Find%20the%20Difference) | [LeetCode](https://leetcode.com/problems/find-the-difference/) | Easy | 05 Dec 2026 | 11:40 pm |
 | 347 | [Factorials in Array](./GeeksForGeeks/Basic/Factorials%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/factorial-number2446/1) | Basic | 05 Dec 2026 | 11:41 pm |
 | 348 | [Closer to sort](./GeeksForGeeks/Medium/Closer%20to%20sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/closer-to-sort-1587115620/1) | Medium | 06 Dec 2026 | 07:48 pm |
+| 349 | [Closest Prime Numbers in Range](./LeetCode/Medium/Closest%20Prime%20Numbers%20in%20Range) | [LeetCode](https://leetcode.com/problems/closest-prime-numbers-in-range/) | Medium | 06 Dec 2026 | 07:49 pm |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 351,
+  "totalSolved": 352,
   "currentStreak": 7,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 139,
-    "medium": 125,
+    "medium": 126,
     "hard": 10,
     "basic": 77
   },
@@ -361,7 +361,8 @@
     "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true,
     "LeetCode_Find_the_Difference": true,
     "GeeksForGeeks_Factorials_in_Array": true,
-    "GeeksForGeeks_Closer_to_sort": true
+    "GeeksForGeeks_Closer_to_sort": true,
+    "LeetCode_Closest_Prime_Numbers_in_Range": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -475,9 +476,10 @@
     "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-05": 2,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "todayProblems": [
-    "Closer to sort"
+    "Closer to sort",
+    "Closest Prime Numbers in Range"
   ]
 }
