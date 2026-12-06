@@ -1,12 +1,12 @@
 {
-  "totalSolved": 350,
-  "currentStreak": 6,
+  "totalSolved": 351,
+  "currentStreak": 7,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-05",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-06",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 139,
-    "medium": 124,
+    "medium": 125,
     "hard": 10,
     "basic": 77
   },
@@ -360,7 +360,8 @@
     "LeetCode_Minimum_Common_Value": true,
     "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true,
     "LeetCode_Find_the_Difference": true,
-    "GeeksForGeeks_Factorials_in_Array": true
+    "GeeksForGeeks_Factorials_in_Array": true,
+    "GeeksForGeeks_Closer_to_sort": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -473,10 +474,10 @@
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 2,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-06": 1
   },
   "todayProblems": [
-    "Find the Difference",
-    "Factorials in Array"
+    "Closer to sort"
   ]
 }
