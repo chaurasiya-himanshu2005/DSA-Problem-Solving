@@ -1,11 +1,11 @@
 {
-  "totalSolved": 352,
-  "currentStreak": 7,
+  "totalSolved": 353,
+  "currentStreak": 8,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-06",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-07",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 139,
+    "easy": 140,
     "medium": 126,
     "hard": 10,
     "basic": 77
@@ -362,7 +362,8 @@
     "LeetCode_Find_the_Difference": true,
     "GeeksForGeeks_Factorials_in_Array": true,
     "GeeksForGeeks_Closer_to_sort": true,
-    "LeetCode_Closest_Prime_Numbers_in_Range": true
+    "LeetCode_Closest_Prime_Numbers_in_Range": true,
+    "LeetCode_Excel_Sheet_Column_Number": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -476,10 +477,10 @@
     "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-05": 2,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "Closer to sort",
-    "Closest Prime Numbers in Range"
+    "Excel Sheet Column Number"
   ]
 }
