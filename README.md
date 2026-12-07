@@ -350,3 +350,4 @@
 | 348 | [Closer to sort](./GeeksForGeeks/Medium/Closer%20to%20sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/closer-to-sort-1587115620/1) | Medium | 06 Dec 2026 | 07:48 pm |
 | 349 | [Closest Prime Numbers in Range](./LeetCode/Medium/Closest%20Prime%20Numbers%20in%20Range) | [LeetCode](https://leetcode.com/problems/closest-prime-numbers-in-range/) | Medium | 06 Dec 2026 | 07:49 pm |
 | 350 | [Excel Sheet Column Number](./LeetCode/Easy/Excel%20Sheet%20Column%20Number) | [LeetCode](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | 07 Dec 2026 | 11:04 am |
+| 351 | [Selection Sort](./GeeksForGeeks/Easy/Selection%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/selection-sort/1) | Easy | 07 Dec 2026 | 11:05 am |
