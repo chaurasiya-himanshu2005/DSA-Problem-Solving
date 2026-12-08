@@ -1,12 +1,12 @@
 {
-  "totalSolved": 355,
+  "totalSolved": 356,
   "currentStreak": 9,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 142,
-    "medium": 126,
+    "medium": 127,
     "hard": 10,
     "basic": 77
   },
@@ -365,7 +365,8 @@
     "LeetCode_Closest_Prime_Numbers_in_Range": true,
     "LeetCode_Excel_Sheet_Column_Number": true,
     "GeeksForGeeks_Selection_Sort": true,
-    "GeeksForGeeks_Count_Sum_Pairs_in_Sorted": true
+    "GeeksForGeeks_Count_Sum_Pairs_in_Sorted": true,
+    "LeetCode_Sum_of_Number_and_Its_Reverse": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -481,9 +482,10 @@
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "todayProblems": [
-    "Count Sum Pairs in Sorted"
+    "Count Sum Pairs in Sorted",
+    "Sum of Number and Its Reverse"
   ]
 }
