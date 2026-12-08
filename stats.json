@@ -1,11 +1,11 @@
 {
-  "totalSolved": 354,
-  "currentStreak": 8,
+  "totalSolved": 355,
+  "currentStreak": 9,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-07",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-08",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 141,
+    "easy": 142,
     "medium": 126,
     "hard": 10,
     "basic": 77
@@ -364,7 +364,8 @@
     "GeeksForGeeks_Closer_to_sort": true,
     "LeetCode_Closest_Prime_Numbers_in_Range": true,
     "LeetCode_Excel_Sheet_Column_Number": true,
-    "GeeksForGeeks_Selection_Sort": true
+    "GeeksForGeeks_Selection_Sort": true,
+    "GeeksForGeeks_Count_Sum_Pairs_in_Sorted": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -479,10 +480,10 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "Excel Sheet Column Number",
-    "Selection Sort"
+    "Count Sum Pairs in Sorted"
   ]
 }
