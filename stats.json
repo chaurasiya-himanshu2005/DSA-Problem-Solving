@@ -1,12 +1,12 @@
 {
-  "totalSolved": 358,
-  "currentStreak": 2,
+  "totalSolved": 359,
+  "currentStreak": 3,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-11",
+  "lastSyncDate": "2026-12-12",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 144,
-    "medium": 127,
+    "medium": 128,
     "hard": 10,
     "basic": 77
   },
@@ -368,7 +368,8 @@
     "GeeksForGeeks_Count_Sum_Pairs_in_Sorted": true,
     "LeetCode_Sum_of_Number_and_Its_Reverse": true,
     "LeetCode_Count_Negative_Numbers_in_a_Sorted_Matrix": true,
-    "GeeksForGeeks_Bitonic_Point": true
+    "GeeksForGeeks_Bitonic_Point": true,
+    "GeeksForGeeks_Search_in_Rotated_Sorted_Array": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -486,9 +487,10 @@
     "2026-12-07": 2,
     "2026-12-08": 2,
     "2026-12-10": 1,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
   },
   "todayProblems": [
-    "Bitonic Point"
+    "Search in Rotated Sorted Array"
   ]
 }
