@@ -355,3 +355,4 @@
 | 353 | [Sum of Number and Its Reverse](./LeetCode/Medium/Sum%20of%20Number%20and%20Its%20Reverse) | [LeetCode](https://leetcode.com/problems/sum-of-number-and-its-reverse/) | Medium | 08 Dec 2026 | 09:21 am |
 | 354 | [Count Negative Numbers in a Sorted Matrix](./LeetCode/Easy/Count%20Negative%20Numbers%20in%20a%20Sorted%20Matrix) | [LeetCode](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Easy | 10 Dec 2026 | 05:55 am |
 | 355 | [Bitonic Point](./GeeksForGeeks/Easy/Bitonic%20Point) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-value-in-a-bitonic-array3001/1) | Easy | 11 Dec 2026 | 09:43 am |
+| 356 | [Count Elements With at Least K Greater Values](./LeetCode/Medium/Count%20Elements%20With%20at%20Least%20K%20Greater%20Values) | [LeetCode](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | Medium | 12 Dec 2026 | 10:15 am |
