@@ -1,11 +1,11 @@
 {
-  "totalSolved": 360,
-  "currentStreak": 3,
+  "totalSolved": 361,
+  "currentStreak": 4,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-12",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-13",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 144,
+    "easy": 145,
     "medium": 129,
     "hard": 10,
     "basic": 77
@@ -370,7 +370,8 @@
     "LeetCode_Count_Negative_Numbers_in_a_Sorted_Matrix": true,
     "GeeksForGeeks_Bitonic_Point": true,
     "GeeksForGeeks_Search_in_Rotated_Sorted_Array": true,
-    "LeetCode_Count_Elements_With_at_Least_K_Greater_Values": true
+    "LeetCode_Count_Elements_With_at_Least_K_Greater_Values": true,
+    "GeeksForGeeks_First_Occurrence_in_Sorted": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -489,10 +490,10 @@
     "2026-12-08": 2,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-12": 2
+    "2026-12-12": 2,
+    "2026-12-13": 1
   },
   "todayProblems": [
-    "Search in Rotated Sorted Array",
-    "Count Elements With at Least K Greater Values"
+    "First Occurrence in Sorted"
   ]
 }
