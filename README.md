@@ -359,3 +359,4 @@
 | 357 | [First Occurrence in Sorted](./GeeksForGeeks/Easy/First%20Occurrence%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | Easy | 13 Dec 2026 | 04:11 pm |
 | 358 | [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | Easy | 13 Dec 2026 | 04:12 pm |
 | 359 | [N-Queens](./LeetCode/Hard/N-Queens) | [LeetCode](https://leetcode.com/problems/n-queens/) | Hard | 13 Dec 2026 | 06:37 pm |
+| 360 | [Minimum Path Sum](./LeetCode/Medium/Minimum%20Path%20Sum) | [LeetCode](https://leetcode.com/problems/minimum-path-sum/) | Medium | 13 Dec 2026 | 11:31 pm |
