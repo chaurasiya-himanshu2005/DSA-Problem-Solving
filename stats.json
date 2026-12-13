@@ -1,13 +1,13 @@
 {
-  "totalSolved": 362,
+  "totalSolved": 363,
   "currentStreak": 4,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 146,
     "medium": 129,
-    "hard": 10,
+    "hard": 11,
     "basic": 77
   },
   "syncedProblems": {
@@ -372,7 +372,8 @@
     "GeeksForGeeks_Search_in_Rotated_Sorted_Array": true,
     "LeetCode_Count_Elements_With_at_Least_K_Greater_Values": true,
     "GeeksForGeeks_First_Occurrence_in_Sorted": true,
-    "LeetCode_Longest_Common_Prefix": true
+    "LeetCode_Longest_Common_Prefix": true,
+    "LeetCode_N-Queens": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -492,10 +493,11 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 2,
-    "2026-12-13": 2
+    "2026-12-13": 3
   },
   "todayProblems": [
     "First Occurrence in Sorted",
-    "Longest Common Prefix"
+    "Longest Common Prefix",
+    "N-Queens"
   ]
 }

@@ -358,3 +358,4 @@
 | 356 | [Count Elements With at Least K Greater Values](./LeetCode/Medium/Count%20Elements%20With%20at%20Least%20K%20Greater%20Values) | [LeetCode](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | Medium | 12 Dec 2026 | 10:15 am |
 | 357 | [First Occurrence in Sorted](./GeeksForGeeks/Easy/First%20Occurrence%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/binary-search-1587115620/1) | Easy | 13 Dec 2026 | 04:11 pm |
 | 358 | [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) | [LeetCode](https://leetcode.com/problems/longest-common-prefix/) | Easy | 13 Dec 2026 | 04:12 pm |
+| 359 | [N-Queens](./LeetCode/Hard/N-Queens) | [LeetCode](https://leetcode.com/problems/n-queens/) | Hard | 13 Dec 2026 | 06:37 pm |
