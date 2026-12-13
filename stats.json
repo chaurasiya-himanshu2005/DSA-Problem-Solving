@@ -1,11 +1,11 @@
 {
-  "totalSolved": 365,
+  "totalSolved": 366,
   "currentStreak": 5,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 146,
+    "easy": 147,
     "medium": 131,
     "hard": 11,
     "basic": 77
@@ -375,7 +375,8 @@
     "LeetCode_Longest_Common_Prefix": true,
     "LeetCode_N-Queens": true,
     "LeetCode_Minimum_Path_Sum": true,
-    "LeetCode_Subsets": true
+    "LeetCode_Subsets": true,
+    "LeetCode_Climbing_Stairs": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -496,9 +497,10 @@
     "2026-12-11": 1,
     "2026-12-12": 2,
     "2026-12-13": 4,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "todayProblems": [
-    "Subsets"
+    "Subsets",
+    "Climbing Stairs"
   ]
 }
