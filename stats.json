@@ -1,12 +1,12 @@
 {
-  "totalSolved": 366,
+  "totalSolved": 367,
   "currentStreak": 5,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 147,
-    "medium": 131,
+    "medium": 132,
     "hard": 11,
     "basic": 77
   },
@@ -376,7 +376,8 @@
     "LeetCode_N-Queens": true,
     "LeetCode_Minimum_Path_Sum": true,
     "LeetCode_Subsets": true,
-    "LeetCode_Climbing_Stairs": true
+    "LeetCode_Climbing_Stairs": true,
+    "GeeksForGeeks_Friends_Pairing_Problem": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -497,10 +498,11 @@
     "2026-12-11": 1,
     "2026-12-12": 2,
     "2026-12-13": 4,
-    "2026-12-14": 2
+    "2026-12-14": 3
   },
   "todayProblems": [
     "Subsets",
-    "Climbing Stairs"
+    "Climbing Stairs",
+    "Friends Pairing Problem"
   ]
 }
