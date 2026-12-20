@@ -1,11 +1,11 @@
 {
-  "totalSolved": 374,
+  "totalSolved": 375,
   "currentStreak": 11,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 153,
+    "easy": 154,
     "medium": 132,
     "hard": 11,
     "basic": 78
@@ -384,7 +384,8 @@
     "LeetCode_Add_Digits": true,
     "GeeksForGeeks_Count_Distinct_in_Array": true,
     "LeetCode_Squares_of_a_Sorted_Array": true,
-    "LeetCode_Fizz_Buzz": true
+    "LeetCode_Fizz_Buzz": true,
+    "GeeksForGeeks_Check_k_Sorted": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -511,9 +512,10 @@
     "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 2
   },
   "todayProblems": [
-    "Fizz Buzz"
+    "Fizz Buzz",
+    "Check k Sorted"
   ]
 }
