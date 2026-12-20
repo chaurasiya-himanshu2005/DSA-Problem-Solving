@@ -369,3 +369,4 @@
 | 367 | [Add Digits](./LeetCode/Easy/Add%20Digits) | [LeetCode](https://leetcode.com/problems/add-digits/) | Easy | 18 Dec 2026 | 09:55 am |
 | 368 | [Count Distinct in Array](./GeeksForGeeks/Basic/Count%20Distinct%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-distinct-elements--130928/1) | Basic | 19 Dec 2026 | 10:21 am |
 | 369 | [Squares of a Sorted Array](./LeetCode/Easy/Squares%20of%20a%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | 19 Dec 2026 | 10:21 am |
+| 370 | [Fizz Buzz](./LeetCode/Easy/Fizz%20Buzz) | [LeetCode](https://leetcode.com/problems/fizz-buzz/) | Easy | 20 Dec 2026 | 10:02 am |
