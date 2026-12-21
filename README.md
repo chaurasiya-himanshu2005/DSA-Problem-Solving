@@ -372,3 +372,4 @@
 | 370 | [Fizz Buzz](./LeetCode/Easy/Fizz%20Buzz) | [LeetCode](https://leetcode.com/problems/fizz-buzz/) | Easy | 20 Dec 2026 | 10:02 am |
 | 371 | [Check k Sorted](./GeeksForGeeks/Easy/Check%20k%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/k-sorted-array1610/1) | Easy | 20 Dec 2026 | 10:07 am |
 | 372 | [1669B - Triple](./Codeforces/basic/1669B%20-%20Triple) | [Codeforces](https://codeforces.com/problemset/problem/1669/B) | basic | 20 Dec 2026 | 10:12 am |
+| 373 | [Max Consecutive Ones III](./LeetCode/Medium/Max%20Consecutive%20Ones%20III) | [LeetCode](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | 21 Dec 2026 | 10:19 am |
