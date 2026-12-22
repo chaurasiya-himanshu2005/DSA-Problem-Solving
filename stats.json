@@ -1,11 +1,11 @@
 {
-  "totalSolved": 378,
-  "currentStreak": 12,
+  "totalSolved": 379,
+  "currentStreak": 13,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-21",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-22",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 154,
+    "easy": 155,
     "medium": 133,
     "hard": 11,
     "basic": 80
@@ -388,7 +388,8 @@
     "GeeksForGeeks_Check_k_Sorted": true,
     "Codeforces_1669B_-_Triple": true,
     "LeetCode_Max_Consecutive_Ones_III": true,
-    "Codeforces_43A_-_Football": true
+    "Codeforces_43A_-_Football": true,
+    "LeetCode_Special_Array_With_X_Elements_Greater_Than_or_Equal_X": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -516,10 +517,10 @@
     "2026-12-18": 1,
     "2026-12-19": 2,
     "2026-12-20": 3,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "Max Consecutive Ones III",
-    "43A - Football"
+    "Special Array With X Elements Greater Than or Equal X"
   ]
 }

@@ -374,3 +374,4 @@
 | 372 | [1669B - Triple](./Codeforces/basic/1669B%20-%20Triple) | [Codeforces](https://codeforces.com/problemset/problem/1669/B) | basic | 20 Dec 2026 | 10:12 am |
 | 373 | [Max Consecutive Ones III](./LeetCode/Medium/Max%20Consecutive%20Ones%20III) | [LeetCode](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | 21 Dec 2026 | 10:19 am |
 | 374 | [43A - Football](./Codeforces/basic/43A%20-%20Football) | [Codeforces](https://codeforces.com/problemset/problem/43/A) | basic | 21 Dec 2026 | 11:38 pm |
+| 375 | [Special Array With X Elements Greater Than or Equal X](./LeetCode/Easy/Special%20Array%20With%20X%20Elements%20Greater%20Than%20or%20Equal%20X) | [LeetCode](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | Easy | 22 Dec 2026 | 12:48 pm |
