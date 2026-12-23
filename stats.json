@@ -1,11 +1,11 @@
 {
-  "totalSolved": 379,
-  "currentStreak": 13,
+  "totalSolved": 380,
+  "currentStreak": 14,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-22",
+  "lastSyncDate": "2026-12-23",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 155,
+    "easy": 156,
     "medium": 133,
     "hard": 11,
     "basic": 80
@@ -389,7 +389,8 @@
     "Codeforces_1669B_-_Triple": true,
     "LeetCode_Max_Consecutive_Ones_III": true,
     "Codeforces_43A_-_Football": true,
-    "LeetCode_Special_Array_With_X_Elements_Greater_Than_or_Equal_X": true
+    "LeetCode_Special_Array_With_X_Elements_Greater_Than_or_Equal_X": true,
+    "LeetCode_GCD_of_Odd_and_Even_Sums": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -518,9 +519,10 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
   },
   "todayProblems": [
-    "Special Array With X Elements Greater Than or Equal X"
+    "GCD of Odd and Even Sums"
   ]
 }
