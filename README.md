@@ -376,3 +376,4 @@
 | 374 | [43A - Football](./Codeforces/basic/43A%20-%20Football) | [Codeforces](https://codeforces.com/problemset/problem/43/A) | basic | 21 Dec 2026 | 11:38 pm |
 | 375 | [Special Array With X Elements Greater Than or Equal X](./LeetCode/Easy/Special%20Array%20With%20X%20Elements%20Greater%20Than%20or%20Equal%20X) | [LeetCode](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | Easy | 22 Dec 2026 | 12:48 pm |
 | 376 | [GCD of Odd and Even Sums](./LeetCode/Easy/GCD%20of%20Odd%20and%20Even%20Sums) | [LeetCode](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy | 23 Dec 2026 | 02:44 pm |
+| 377 | [Max Number of K-Sum Pairs](./LeetCode/Medium/Max%20Number%20of%20K-Sum%20Pairs) | [LeetCode](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | 24 Dec 2026 | 12:32 pm |
