@@ -378,3 +378,4 @@
 | 376 | [GCD of Odd and Even Sums](./LeetCode/Easy/GCD%20of%20Odd%20and%20Even%20Sums) | [LeetCode](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy | 23 Dec 2026 | 02:44 pm |
 | 377 | [Max Number of K-Sum Pairs](./LeetCode/Medium/Max%20Number%20of%20K-Sum%20Pairs) | [LeetCode](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | 24 Dec 2026 | 12:32 pm |
 | 378 | [Two Sum II - Input Array Is Sorted](./LeetCode/Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | 25 Dec 2026 | 02:32 pm |
+| 379 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 26 Dec 2026 | 10:46 am |
