@@ -379,3 +379,4 @@
 | 377 | [Max Number of K-Sum Pairs](./LeetCode/Medium/Max%20Number%20of%20K-Sum%20Pairs) | [LeetCode](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | 24 Dec 2026 | 12:32 pm |
 | 378 | [Two Sum II - Input Array Is Sorted](./LeetCode/Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | 25 Dec 2026 | 02:32 pm |
 | 379 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 26 Dec 2026 | 10:46 am |
+| 380 | [Check Divisibility by Digit Sum and Product](./LeetCode/Easy/Check%20Divisibility%20by%20Digit%20Sum%20and%20Product) | [LeetCode](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy | 27 Dec 2026 | 10:57 am |

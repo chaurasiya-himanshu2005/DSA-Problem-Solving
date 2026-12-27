@@ -1,11 +1,11 @@
 {
-  "totalSolved": 383,
-  "currentStreak": 17,
+  "totalSolved": 384,
+  "currentStreak": 18,
   "maxStreak": 105,
-  "lastSyncDate": "2026-12-26",
+  "lastSyncDate": "2026-12-27",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 157,
+    "easy": 158,
     "medium": 135,
     "hard": 11,
     "basic": 80
@@ -393,7 +393,8 @@
     "LeetCode_GCD_of_Odd_and_Even_Sums": true,
     "LeetCode_Max_Number_of_K-Sum_Pairs": true,
     "LeetCode_Two_Sum_II_-_Input_Array_Is_Sorted": true,
-    "LeetCode_Best_Time_to_Buy_and_Sell_Stock": true
+    "LeetCode_Best_Time_to_Buy_and_Sell_Stock": true,
+    "LeetCode_Check_Divisibility_by_Digit_Sum_and_Product": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -526,9 +527,10 @@
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   },
   "todayProblems": [
-    "Best Time to Buy and Sell Stock"
+    "Check Divisibility by Digit Sum and Product"
   ]
 }
