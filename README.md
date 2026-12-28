@@ -381,3 +381,4 @@
 | 379 | [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | 26 Dec 2026 | 10:46 am |
 | 380 | [Check Divisibility by Digit Sum and Product](./LeetCode/Easy/Check%20Divisibility%20by%20Digit%20Sum%20and%20Product) | [LeetCode](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy | 27 Dec 2026 | 10:57 am |
 | 381 | [Last Duplicate in Sorted](./GeeksForGeeks/Basic/Last%20Duplicate%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/last-duplicate-element-in-a-sorted-array5539/1) | Basic | 27 Dec 2026 | 11:56 pm |
+| 382 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 28 Dec 2026 | 02:19 pm |
