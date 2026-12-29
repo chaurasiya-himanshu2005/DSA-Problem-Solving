@@ -1,14 +1,14 @@
 {
-  "totalSolved": 387,
+  "totalSolved": 388,
   "currentStreak": 20,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 159,
     "medium": 136,
     "hard": 11,
-    "basic": 81
+    "basic": 82
   },
   "syncedProblems": {
     "GeeksForGeeks_Number_of_factors": true,
@@ -397,7 +397,8 @@
     "LeetCode_Check_Divisibility_by_Digit_Sum_and_Product": true,
     "GeeksForGeeks_Last_Duplicate_in_Sorted": true,
     "LeetCode_Stone_Removal_Game": true,
-    "LeetCode_Maximum_Sum_Circular_Subarray": true
+    "LeetCode_Maximum_Sum_Circular_Subarray": true,
+    "GeeksForGeeks_1_to_n_Without_Loop": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -533,9 +534,10 @@
     "2026-12-26": 1,
     "2026-12-27": 2,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "todayProblems": [
-    "Maximum Sum Circular Subarray"
+    "Maximum Sum Circular Subarray",
+    "1 to n Without Loop"
   ]
 }

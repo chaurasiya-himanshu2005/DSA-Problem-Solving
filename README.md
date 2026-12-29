@@ -383,3 +383,4 @@
 | 381 | [Last Duplicate in Sorted](./GeeksForGeeks/Basic/Last%20Duplicate%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/last-duplicate-element-in-a-sorted-array5539/1) | Basic | 27 Dec 2026 | 11:56 pm |
 | 382 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 28 Dec 2026 | 02:19 pm |
 | 383 | [Maximum Sum Circular Subarray](./LeetCode/Medium/Maximum%20Sum%20Circular%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 29 Dec 2026 | 10:49 am |
+| 384 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 29 Dec 2026 | 10:50 am |
