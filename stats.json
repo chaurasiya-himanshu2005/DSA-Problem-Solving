@@ -1,11 +1,11 @@
 {
-  "totalSolved": 391,
+  "totalSolved": 392,
   "currentStreak": 22,
   "maxStreak": 105,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 160,
+    "easy": 161,
     "medium": 138,
     "hard": 11,
     "basic": 82
@@ -401,7 +401,8 @@
     "GeeksForGeeks_1_to_n_Without_Loop": true,
     "LeetCode_Smallest_All-Ones_Multiple": true,
     "LeetCode_Single_Number": true,
-    "LeetCode_Number_of_Islands": true
+    "LeetCode_Number_of_Islands": true,
+    "LeetCode_Power_of_Four": true
   },
   "activityHistory": {
     "2026-08-16": 3,
@@ -539,10 +540,11 @@
     "2026-12-28": 1,
     "2026-12-29": 2,
     "2026-12-30": 1,
-    "2026-12-31": 2
+    "2026-12-31": 3
   },
   "todayProblems": [
     "Single Number",
-    "Number of Islands"
+    "Number of Islands",
+    "Power of Four"
   ]
 }

@@ -387,3 +387,4 @@
 | 385 | [Smallest All-Ones Multiple](./LeetCode/Medium/Smallest%20All-Ones%20Multiple) | [LeetCode](https://leetcode.com/problems/smallest-all-ones-multiple/) | Medium | 30 Dec 2026 | 11:10 am |
 | 386 | [Single Number](./LeetCode/Easy/Single%20Number) | [LeetCode](https://leetcode.com/problems/single-number/) | Easy | 31 Dec 2026 | 10:36 am |
 | 387 | [Number of Islands](./LeetCode/Medium/Number%20of%20Islands) | [LeetCode](https://leetcode.com/problems/number-of-islands/) | Medium | 31 Dec 2026 | 04:15 pm |
+| 388 | [Power of Four](./LeetCode/Easy/Power%20of%20Four) | [LeetCode](https://leetcode.com/problems/power-of-four/) | Easy | 31 Dec 2026 | 04:26 pm |
