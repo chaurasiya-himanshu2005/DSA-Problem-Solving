@@ -385,3 +385,4 @@
 | 383 | [Maximum Sum Circular Subarray](./LeetCode/Medium/Maximum%20Sum%20Circular%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 29 Dec 2026 | 10:49 am |
 | 384 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 29 Dec 2026 | 10:50 am |
 | 385 | [Smallest All-Ones Multiple](./LeetCode/Medium/Smallest%20All-Ones%20Multiple) | [LeetCode](https://leetcode.com/problems/smallest-all-ones-multiple/) | Medium | 30 Dec 2026 | 11:10 am |
+| 386 | [Single Number](./LeetCode/Easy/Single%20Number) | [LeetCode](https://leetcode.com/problems/single-number/) | Easy | 31 Dec 2026 | 10:36 am |
